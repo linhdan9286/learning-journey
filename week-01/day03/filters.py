@@ -9,4 +9,4 @@ def total_by_customer(orders: list[dict]) -> dict[str, int]:
     return output
 
 def summary(orders: list[dict]) -> tuple[int, int]:
-    return [len(orders), sum(order['amount'] for order in orders)]
+    return len(orders), sum(order['amount'] for order in orders)
