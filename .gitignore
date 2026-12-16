@@ -4,3 +4,4 @@
 *.log
 .env
 __pycache__/
+week-01/day04/orders_clean.json
